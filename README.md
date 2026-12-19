@@ -1,33 +1,76 @@
 # SwiftConnect
 
-Use your Android phone as a microphone on Windows over the same Wi-Fi network or a wired USB-tethering connection.
+**Turn your Android phone into a microphone for your Windows PC.**
 
-## Download latest version
+Connect over Wi-Fi or USB tethering, then select the system-wide microphone in your preferred calls, games or recording applications. SwiftConnect works over a local connection without an account or internet service for audio streaming.
 
-| Windows | Android |
+## Download
+
+| **Windows** | **Android** |
 | :---: | :---: |
-| **[⬇ Download SwiftConnect.exe](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect.exe)** | **[⬇ Download SwiftConnect.apk](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect.apk)** |
-| Windows 10/11 (64-bit) | Android 10 or newer |
+| Windows 10 or 11 · x64 | Android 10 or newer |
+| **[Download SwiftConnect.exe](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect.exe)** | **[Download SwiftConnect.apk](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect.apk)** |
 
-Both links always download the latest published stable release.
+[Latest release and release notes](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest) · [All releases](https://github.com/Lavender-05/SwiftConnect-Releases/releases) · [Setup and troubleshooting](HELP.md)
 
-[View release notes and all versions](https://github.com/Lavender-05/SwiftConnect-Releases/releases).
+The download links always point to the latest published version. Install or run only the file for your device.
 
-## Getting started
+## Quick setup
 
-1. Run the Windows application. If needed, choose **Set up microphone** and approve the bundled VB-CABLE driver installation.
-2. Install the signed Android APK on your phone.
-3. Start the Windows receiver and connect from your phone using Wi-Fi or USB tethering.
-4. Select **CABLE Output (VB-Audio Virtual Cable)** as the microphone in your preferred Windows application.
+1. **Windows:** Run the EXE and choose **Set up microphone** if prompted. Approve the bundled VB-CABLE driver setup; restart Windows if required.
+2. **Android:** Install the signed APK and allow microphone access.
+3. **Connect:** Start the Windows receiver. In the Android app, choose Wi-Fi or USB, find the computer or enter its IP address, and enter the pairing PIN.
+4. **Use the microphone:** Select **CABLE Output (VB-Audio Virtual Cable)** in Windows, Discord, Google Meet, Zoom, OBS, Steam, Valorant or another application that supports a Windows recording device.
 
-## Application updates
+<table>
+<tr><th>Wi-Fi</th><th>USB</th></tr>
+<tr><td>Connect the phone and computer to the same trusted private network. The PC may be connected by Ethernet to the same router.</td><td>Connect using a data-capable cable, then enable Android USB tethering and choose USB in SwiftConnect.</td></tr>
+</table>
 
-SwiftConnect checks for new releases on startup and every 60 minutes while open (Android: foreground only). Updates are downloaded and installed only with your approval.
+[Need help connecting?](HELP.md#connection-problems)
 
-A release includes signed update metadata (`update.json` and `update.sig`) and third-party notices. You do not need to download those files manually. GitHub's automatically generated source archives are not installers.
+## Features
 
-Only approved, published releases are offered to the updater. If the release service is temporarily unavailable, microphone streaming continues to work normally. The next scheduled check retries.
+| Audio | Connection and convenience |
+| --- | --- |
+| Mono or stereo, selectable sample rates | Wi-Fi and USB tethering |
+| Microphone mute, gain control and boost | Local device discovery and reconnection |
+| Live audio meters, optional AGC and peak limiter | Background audio streaming |
+| Configurable Windows push-to-talk and shortcuts | Light, dark and system themes |
+| Optional noise processing and device-dependent effects | Built-in updater for both platforms |
 
-**Migrating from an older Android version?** SwiftConnect uses the new permanent application ID `com.swiftconnect.app`. Install the signed SwiftConnect APK once, then configure your phone's settings again. Your older app is separate and can be removed when you are ready.
+Stereo and some audio effects depend on the phone hardware. Background streaming and screen-lock behavior depend on Android's operating-system and battery restrictions.
 
-This repository distributes official release packages. Application source code and signing credentials are not included.
+## Updating SwiftConnect
+
+The application checks for updates at startup and every 60 minutes while open (Android: foreground only). When an update is available, you choose whether to download and install it. Active microphone streaming must be stopped before installation.
+
+<details>
+<summary><strong>Which files do I need to download?</strong></summary>
+
+For a normal installation, download the Windows EXE or Android APK above. The updater automatically uses `update.json` and `update.sig` to verify updates; do not download those files manually.
+
+Third-party notices describe bundled software. GitHub's **Source code (zip)** and **Source code (tar.gz)** archives are snapshots of this public distribution repository, not the application installers or private source.
+
+</details>
+
+<details>
+<summary><strong>Moving from an older Android app?</strong></summary>
+
+SwiftConnect uses the permanent Android application ID `com.swiftconnect.app`. Install the new signed APK once, configure your phone settings, and remove the older app when you no longer need it. The two apps are separate Android installations.
+
+</details>
+
+## Privacy and security
+
+- Audio is relayed directly over the local connection; SwiftConnect does not upload recordings to a cloud service.
+- Audio streaming is currently unencrypted. Use a trusted local network or USB tethering and do not expose the receiver ports publicly.
+- Release updates are signed and verified before installation. The installed microphone continues to work if the update service is unavailable.
+
+## Support
+
+[Setup and troubleshooting](HELP.md) · [Report an issue or request a feature](https://github.com/Lavender-05/SwiftConnect-Releases/issues/new)
+
+When reporting problems, include your app version, Android/Windows versions, connection type and the exact error message. Do not post pairing PINs, private keys, access tokens or other sensitive information.
+
+SwiftConnect uses the original standard VB-CABLE driver from [VB-Audio Software](https://vb-cable.com/). See the third-party notices included in each release. This repository distributes official packages; the application source and signing credentials are not included.
