@@ -55,6 +55,27 @@ If a check fails because the release service is unavailable, your installed appl
 
 For the first migration from an older differently identified Android app, install the signed SwiftConnect APK as a separate application and re-enter settings. Future SwiftConnect updates retain the same application ID and signing identity.
 
+## Installation security warnings
+
+SwiftConnect is distributed directly through this repository. Keep Microsoft Defender, SmartScreen and Google Play Protect enabled.
+
+| Warning | What it means / what to do |
+| --- | --- |
+| Windows: "isn't commonly downloaded" or an unrecognized app | SwiftConnect's portable EXE may have low download reputation; its signed update manifest is not a trusted Windows publisher certificate. Verify the exact file and report the warning if concerned. |
+| Android: unknown source or install confirmation | Android requires user consent to install apps outside Google Play. This is different from a harmful-app detection. |
+| Android: "Install harmful app" / Play Protect block, or Windows malware detection | Stop installation. Do not override the warning or disable protection. Report the full warning, version, and SHA-256 so the developer can investigate and, if appropriate, appeal the classification. |
+
+Only obtain files through [official releases](https://github.com/Lavender-05/SwiftConnect-Releases/releases). The existing in-app updater verifies signed metadata and package integrity. For a manual download, use PowerShell in the folder containing the file:
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\SwiftConnect.exe
+Get-FileHash -Algorithm SHA256 -LiteralPath .\SwiftConnect.apk
+```
+
+Run the command for the file you downloaded and compare the hash with the corresponding entry in that release's `update.json`. A matching hash or clean antivirus scan alone is not proof that a file is safe or approved by Google or Microsoft.
+
+Developers can appeal incorrectly flagged APKs through [Google's app verification appeal](https://support.google.com/android/answer/2992033) and submit specific Windows malware detections to [Microsoft](https://www.microsoft.com/en-us/wdsi/filesubmission). Low download reputation by itself is not a malware verdict.
+
 ## Reporting a problem
 
 [Open a public issue](https://github.com/Lavender-05/SwiftConnect-Releases/issues/new) with:
