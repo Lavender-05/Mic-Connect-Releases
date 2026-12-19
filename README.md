@@ -6,14 +6,16 @@ Connect over Wi-Fi or USB tethering, then select the system-wide microphone in y
 
 ## Download
 
+<!-- swiftconnect-downloads:start -->
 | **Windows** | **Android** |
 | :---: | :---: |
 | Windows 10 or 11 · x64 | Android 10 or newer |
 | **[Download SwiftConnect.exe](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect.exe)** | **[Download SwiftConnect.apk](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest/download/SwiftConnect.apk)** |
+<!-- swiftconnect-downloads:end -->
 
 [Latest release and release notes](https://github.com/Lavender-05/SwiftConnect-Releases/releases/latest) · [All releases](https://github.com/Lavender-05/SwiftConnect-Releases/releases) · [Setup and troubleshooting](HELP.md)
 
-The download links always point to the latest published version. Install or run only the file for your device.
+The links are refreshed automatically after each published release. If a link is temporarily unavailable, use the latest release page above. Starting in v2.4.3, each downloadable filename contains its version; install or run only the file for your device.
 
 ## Quick setup
 
@@ -42,6 +44,8 @@ The download links always point to the latest published version. Install or run 
 Stereo and some audio effects depend on the phone hardware. Background streaming and screen-lock behavior depend on Android's operating-system and battery restrictions.
 
 ## Updating SwiftConnect
+
+**One-time upgrade starting with v2.4.3:** Versions through v2.4.2 require a manual download once because the release filenames are changing. Close the Windows receiver and replace its EXE; on Android, install the signed APK over the existing app without uninstalling. Future updates use the new versioned names.
 
 The application checks for updates at startup and every 60 minutes while open (Android: foreground only). When an update is available, you choose whether to download and install it. Active microphone streaming must be stopped before installation.
 

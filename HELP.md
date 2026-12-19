@@ -49,6 +49,8 @@ The receiver uses TCP 47830 for audio transport and UDP 47831 for discovery. Do 
 
 ## Updates
 
+Starting with v2.4.3, releases use version-qualified EXE and APK names only. If you are using v2.4.2 or earlier and the new update is unavailable, manually download the latest release once. Close SwiftConnect on Windows before replacing the portable executable. On Android, install the new signed APK over the existing installation; do not uninstall it first. Future in-app updates use the version-qualified names. Windows updates replace the current executable in place, so its local filename may still show the version originally downloaded; the title bar shows the actual installed version.
+
 Stop streaming before downloading or installing an update. Android may require confirmation and permission to install updates from SwiftConnect. Windows uses a portable EXE and needs a user-writable application folder.
 
 If a check fails because the release service is unavailable, your installed application still works. Retry manually or wait for the next scheduled check.
