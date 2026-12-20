@@ -1,5 +1,7 @@
 # SwiftConnect
 
+<img src="assets/logo.png" alt="SwiftConnect logo" width="112" height="112">
+
 **Turn your Android phone into a microphone for your Windows PC.**
 
 Connect over Wi-Fi or USB tethering, then select the system-wide microphone in your preferred calls, games or recording applications. SwiftConnect works over a local connection without an account or internet service for audio streaming.
@@ -68,7 +70,7 @@ SwiftConnect uses the permanent Android application ID `com.swiftconnect.app`. I
 ## Privacy and security
 
 - Audio is relayed directly over the local connection; SwiftConnect does not upload recordings to a cloud service.
-- Audio streaming is currently unencrypted. Use a trusted local network or USB tethering and do not expose the receiver ports publicly.
+- Audio is unencrypted by default. Optional encrypted streaming is available from v2.4.3: enable encryption on both devices and enter the temporary key shown on Windows. Use a trusted local network or USB tethering and do not expose the receiver ports publicly.
 - Release updates are signed and verified before installation. The installed microphone continues to work if the update service is unavailable.
 
 ## Support
